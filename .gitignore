@@ -1,1 +1,13 @@
 **/skills
+# Devenv
+.devenv*
+devenv.local.nix
+devenv.local.yaml
+devenv.nix
+devenv.yaml
+
+# direnv
+.direnv
+
+# pre-commit
+.pre-commit-config.yaml
